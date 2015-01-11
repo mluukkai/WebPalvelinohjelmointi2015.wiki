@@ -1,4 +1,4 @@
-Asennamme tässä Rubyn version 2.0.0 ja Railsin version 4.0.2 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
+Asennamme tässä Rubyn version 2.2.0 ja Railsin version 4.2.0 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
 
 Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvin hieman vanhempaa lähisukulaista.
 
@@ -6,7 +6,7 @@ Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvi
 
 **Huom:** seuraavassa on ohjeet ainoastaan Linuxille ja OSX:lle. 
 
-Ruby on Rails 4.0 -sovelluskehityksen työkaluja ei ole kovin helppo asentaa Windows-ympäristöön. Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2014/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
+Ruby on Rails 4.2 -sovelluskehityksen työkaluja ei ole kovin helppo asentaa Windows-ympäristöön. Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2014/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
 
 Jos haluat välttämättä käyttää Windowsia ja et suostu virtuaaliympäristön käyttöön, tapahtuu kurssille osallistuminen omalla vastuulla.
 
@@ -43,10 +43,10 @@ Käynnistä tässä vaiheessa terminaali uudelleen tai aja <code>source .bashrc<
 
 Tämän jälkeen asennetaan ja määrittellään käytettävä Ruby:n versio komennoilla
 
-    rbenv install 2.0.0-p353
-    rbenv global 2.0.0-p353
+    rbenv install 2.2.0
+    rbenv global 2.2.0
 
-Komento asentaa Rubyn version 2.0.0-p353, joka on Ruby 2.0.0:n uusin versio 6.1.2014. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
+Komento asentaa Rubyn version 2.2.0, joka on Ruby uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
 
 Varmista että komennon <code>which ruby</code> tulos on suunilleen seuraava:
 
