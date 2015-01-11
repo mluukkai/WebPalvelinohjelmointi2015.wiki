@@ -35,8 +35,11 @@ Kurssin kokonaispistemäärä on 45 pistettä, laskuharjoitusten maksimi on 30 p
 
 Luento maanantaisin klo 16-18 salissa CK112.
 
-Paja 
-* tba
+### Paja
+
+Pajaohjaus pidetään luokassa B221
+
+* Keskiviikkoisin klo 13-15 (Kalle Ilves)
 
 ## Materiaali ja laskarit
 
