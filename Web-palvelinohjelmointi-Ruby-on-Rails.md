@@ -25,7 +25,7 @@ Kurssin rakenne poikkeaa jossain määrin laitoksen kurssistandardista. Kurssill
 
 Osa viikon tehtävistä on käytännössä pakollisia, muuten eteneminen pysähtyy viikon osalta. Osa tehtävistä taas on vapaaehtoisia, ei-kriittisten ominaisuuksien toteutuksia.
 
-Yksi kurssin tärkeimmistä oppimistavoitteista on itsenäiseen tiedonhakuun kannustaminen. Tämän takia kurssimateriaali ei ole kaikilta osin yksinään riittävä tehtävien ratkaisemiseen. Kurssilla ei esim. varsinaisesti opeteta Rubyä ollenkaan, jokaisen osallistujan on hankittava kurssin aikana omatoimisesti riittävät valmiudet Rubyn käyttöön, ks. [ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2014/blob/master/web/rubyn_perusteita.md)
+Yksi kurssin tärkeimmistä oppimistavoitteista on itsenäiseen tiedonhakuun kannustaminen. Tämän takia kurssimateriaali ei ole kaikilta osin yksinään riittävä tehtävien ratkaisemiseen. Kurssilla ei esim. varsinaisesti opeteta Rubyä ollenkaan, jokaisen osallistujan on hankittava kurssin aikana omatoimisesti riittävät valmiudet Rubyn käyttöön, ks. [ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/rubyn_perusteita.md)
 
 ## Arvosteluperusteet
 
@@ -48,11 +48,11 @@ Pajaohjaus pidetään luokassa B221
 
 ## Linkkejä
 
-[Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2014/wiki/railsin-asennus)
+[Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/railsin-asennus)
 
-[git- ja githubohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2014/wiki/versionhallinta)
+[git- ja githubohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/Versionhallinta)
 
-[Ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2014/blob/master/web/rubyn_perusteita.md)
+[Ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/rubyn_perusteita.md)
 
 [tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
 
