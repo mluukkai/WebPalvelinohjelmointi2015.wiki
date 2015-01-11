@@ -43,7 +43,8 @@ Pajaohjaus pidetään luokassa B221
 
 ## Materiaali ja laskarit
 
-* tulossa...
+
+* [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) tehtävien deadline su 18.1. klo 23.59
 
 ## Linkkejä
 
@@ -53,7 +54,7 @@ Pajaohjaus pidetään luokassa B221
 
 [Ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2014/blob/master/web/rubyn_perusteita.md)
 
-[tehtäväkirjanpito](http://wadrorstats2014.herokuapp.com)
+[tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
 
 [Kurssin Tietokone työvälineenä HTML:ää koskeva osuus](https://docs.google.com/document/pub?id=1kjfJx2KH6YOB7NC9oHHIBFMRQs8WoDFbhu-xYKQsjFs)
 
@@ -62,7 +63,8 @@ Pajaohjaus pidetään luokassa B221
 Rails-tuki löytyy useimmista kehitysympäristöistä. Koska Ruby on dynaamisesti tyypitetty, tulkattava kieli, kehitysympäristöjen tuki (esim. automaattinen koodintäydennys) ei ole läheskään samaa luokkaa kuin esim. Javalla ohjelmoitaessa.
 
 Tämän hetken "paras" Rails-kehitysympäristö on Jetbrainsin kehittämä RubyMine http://www.jetbrains.com/ruby/
-Ohjelma on maksullinen, mutta laitoksella on ilmainen akateeminen lisenssi RubyMinen käyttöön. Lisenssin löydät [täältä](https://www.cs.helsinki.fi/i/mluukkai/rubymine.txt). Lisenssi oikeuttaa ohjelman asentamisen myös omalle koneelle. Itse käytän RubyMineä ainoastaan editorina, Railsin komennot suoritan komentoriviltä.
+Ohjelma on maksullinen, mutta laitoksella on ilmainen akateeminen lisenssi RubyMinen käyttöön. Lisenssin löydät [täältä](https://www.cs.helsinki.fi/i/mluukkai/rubymine.txt). Lisenssi oikeuttaa ohjelman asentamisen myös omalle koneelle. Kaikki @helsinki-emailosoitteen omaavat saavat lisenssin myös suoraan JetBrainsin sivuilta.
+Itse käytän RubyMineä ainoastaan editorina, Railsin komennot suoritan komentoriviltä.
 
 Myös useat tekstieditorit (esim. [SublimeText](http://www.sublimetext.com/), TextMate, VIM, emacs) tarjoavat kohtuullisen Rails-tuen.
 
