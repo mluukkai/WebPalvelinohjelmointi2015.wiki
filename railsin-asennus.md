@@ -1,0 +1,74 @@
+Asennamme tässä Rubyn version 2.0.0 ja Railsin version 4.0.2 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
+
+Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvin hieman vanhempaa lähisukulaista.
+
+**Älä kuitenkaan missään tapauksessa asenna Rubyä/Railsia Linuxin pakettinhallintajärjestelmän kautta!**
+
+**Huom:** seuraavassa on ohjeet ainoastaan Linuxille ja OSX:lle. 
+
+Ruby on Rails 4.0 -sovelluskehityksen työkaluja ei ole kovin helppo asentaa Windows-ympäristöön. Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2014/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
+
+Jos haluat välttämättä käyttää Windowsia ja et suostu virtuaaliympäristön käyttöön, tapahtuu kurssille osallistuminen omalla vastuulla.
+
+## rbenv Linuxille
+
+Allaolevat on testattu laitoksen koneissa ja Ubuntun uusimman LTS version kanssa. Seuraavassa luvussa ohjeet OSX:lle. Windowsiin asentaminen ainoastaan omalla vastuulla! 
+
+Huom: koneella tulee olla muutamia kirjastoja, joiden asennus onnistuu Ubuntussa komennolla <code>apt-get install build-essential zlib1g-dev libpq-dev git sqlite3 libsqlite3-dev</code>. Laitoksen koneilla kirjastot ovat valmiina.
+
+Seuraa sivun https://github.com/sstephenson/rbenv#installation kohtaa Installation, Basic GitHub Checkout.
+* HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
+* HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/sstephenson/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
+
+## rbenv OSXlle
+
+Rbenvin asennus onnistuu helpoiten homebrew:in avulla. Ohjeet homebrewin asennukseen löydät osoitteesta http://brew.sh/
+
+Homebrewin asennuksen jälkeen 
+
+    brew update
+    brew install rbenv
+    brew install ruby-build
+
+Lisää myös rivit  
+
+    export PATH="$HOME/.rbenv/bin:$PATH"  
+    eval "$(rbenv init -)"
+
+.bashrc tiedostoon kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. Sama ohje löytyy rbenvin asennusohjeesta: https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x
+
+Käynnistä tässä vaiheessa terminaali uudelleen tai aja <code>source .bashrc</code>  
+
+## Rubyn ja Railsin asennus
+
+Tämän jälkeen asennetaan ja määrittellään käytettävä Ruby:n versio komennoilla
+
+    rbenv install 2.0.0-p353
+    rbenv global 2.0.0-p353
+
+Komento asentaa Rubyn version 2.0.0-p353, joka on Ruby 2.0.0:n uusin versio 6.1.2014. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
+
+Varmista että komennon <code>which ruby</code> tulos on suunilleen seuraava:
+
+    /Users/kayttajatunnus/.rbenv/shims/ruby
+
+Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mahdollisiin __Overwrite the executable?__ -kyselyihin Y):
+
+    echo 'gem: --no-ri --no-rdoc' >> ~/.gemrc
+    gem install rdoc
+    gem install bundler
+    gem install rake 
+    rbenv rehash
+    gem install rails
+    rbenv rehash
+
+## VirtualBox
+
+Virtual Box https://www.virtualbox.org/ on mm. Windowsilla toimiva ilmainen [virtualisointiympäristö](https://www.virtualbox.org/wiki/Virtualization), joka mahdollistaa esim. Linuxin suorittamisen Windows-koneen sovelluksena. 
+
+[Täältä](http://www.cs.helsinki.fi/u/mluukkai/wadror/VirtualBoxImage.zip) löydät VirtualBox-imagen, jonne on asennettu valmiiksi Ubuntu Linux, Rails-kehitysympäristö sekä RubyMine. Virtuaalikoneella on admin-oikeudet omaava käyttäjätunnus <code>wadror</code> salasana <code>wadror</code>.
+
+Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.virtualbox.org/wiki/Downloads), lataa [virtuaalikoneimagen](http://) sisältävä zip-paketti ja pura se.
+
+Huomaa, että pystyt kirjautumaan virtuaalikoneeseen esim. puttyllä tai Remote Desktopilla Windows-koneeltasi. Muuta virtuaalikoneensi asetuksista verkon tyypiksi __bridged__.
+Linux-virtuaalikoneen ip-osoite selviää kun kirjoitat terminaalissa komennon <code>ifconfig</code>. Voit myös avata virtuaalikoneella pyörivän Rails-sovelluksen Windows-koneesta käsin kirjoittamalla selaimeen osoitteeksi <code>koneenIPosoite:3000/breweries</code>
