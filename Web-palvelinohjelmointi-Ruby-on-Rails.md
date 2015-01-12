@@ -47,7 +47,7 @@ Pajaohjaus pidetään luokassa B221
 Ainakin viikoilla 2 ja 3 (22-29.1.) on lisäksi pajaa seuraavina aikoina
 
 * Keskiviikkona 10-12
-* Torstaina 12-13
+* Torstaina 15-16
 
 ## Materiaali ja laskarit
 
