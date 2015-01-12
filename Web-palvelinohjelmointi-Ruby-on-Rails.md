@@ -44,6 +44,11 @@ Pajaohjaus pidetään luokassa B221
 * Keskiviikkoisin klo 13-15 (Kalle Ilves)
 * Torstaisin 13-15 (Leo Leppänen)
 
+Ainakin viikoilla 2 ja 3 (22-29.1.) on lisäksi pajaa seuraavina aikoina
+
+* Keskiviikkona 10-12
+* Torstaina 12-13
+
 ## Materiaali ja laskarit
 
 
