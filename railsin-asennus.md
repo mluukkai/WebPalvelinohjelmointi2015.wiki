@@ -71,6 +71,20 @@ Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mah
     gem install rails
     rbenv rehash
 
+HUOM: Jos saat seuraavan virheen käynnistäessäsi palvelinta: 
+<code> bin/rails:6: warning: already initialized constant APP_PATH
+/home/user/myProject/bin/rails:6: warning: previous 
+                     definition of APP_PATH was here
+</code>
+
+Tulee sinun lisätä projektin Gemfileen seuraava rivi:
+<code> gem 'rb-readline' </code>
+
+ja ajaa:
+
+<code> bundle install </code>
+
+
 ## VirtualBox
 
 Virtual Box https://www.virtualbox.org/ on mm. Windowsilla toimiva ilmainen [virtualisointiympäristö](https://www.virtualbox.org/wiki/Virtualization), joka mahdollistaa esim. Linuxin suorittamisen Windows-koneen sovelluksena. 
