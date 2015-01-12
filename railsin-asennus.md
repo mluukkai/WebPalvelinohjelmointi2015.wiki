@@ -1,6 +1,7 @@
 **:exclamation: Asennuksessa kestää erityisesti laitoksen koneilla pitkään :exclamation:**
 
-**:exclamation: HUOM sudoa ei tule käyttää Rbenv:iä tai muita ruby version managereja käyttäessä :exclamation:**
+**:exclamation: HUOM sudoa ei tule käyttää Rbenv:iä tai muita ruby version managereja käyttäessä :exclamation:** 
+Asennus tehdään käyttäjän omaan kotihakemistoon.
 
 
 Varaa asennukseen kunnolla aikaa ja tee se mielusti joskus kun levypalvelinten käyttö on muutoin vähäistä. Älä jätä asennusta ohjauksen alkuun jos haluat tehdä muutakin kuin pyöritellä peukaloita.
