@@ -73,7 +73,7 @@ Lisää myös rivit
 
 .bashrc tiedostoon kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. Sama ohje löytyy rbenvin asennusohjeesta: https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x
 
-Huomautus edelliseen, jos et tiedä tarkalleen mitä .bashrc tekee tai mitä sen pitäisi tehdä ks: http://superuser.com/questions/244964/mac-os-x-bashrc-not-working
+Huomautus edelliseen: Jos et tiedä tarkalleen mitä .bashrc tekee tai mitä sen pitäisi tehdä ks: http://superuser.com/questions/244964/mac-os-x-bashrc-not-working
 Katso erityisesti toinen ja kolmas postaus.
 Eli jos seuraavassa kohdassa valitset (vain) terminaalin uudelleenkäynnistyksen, niin asennus etenee suunnitellusti jos huolehdit että kotihakemistossa on tiedosto .bash_profile, joka sisältää ainakin yllä mainitut rivit
 export...
