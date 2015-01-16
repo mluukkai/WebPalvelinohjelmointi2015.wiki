@@ -39,8 +39,8 @@ Seuraa sivun https://github.com/sstephenson/rbenv#installation kohtaa Installati
 Voit myös haluessasi suorittaa rbenvin, ruby 2.2.0 ja railsin asennuksen copy-pasteamalla allaolevan koodin terminaaliin:
 ```shell
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
-echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
-echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/shims:$PATH"' >> ~/.bash_profile
+echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/shims:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 source ~/.bashrc
