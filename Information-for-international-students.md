@@ -13,3 +13,5 @@ The topic of the application can be picked freely.
 After finishing the project you can take the exam.
 
 In case of running into problems there is guidance available Wednesdays and Thursdays 13-15 at room B221.
+
+There is actually a plan to translate the course material in English. However the translation will not be ready within the next 6 months.
