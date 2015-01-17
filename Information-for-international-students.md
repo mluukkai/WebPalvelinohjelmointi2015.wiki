@@ -7,6 +7,7 @@ After you have gone through the material, you should build yourself a small Rail
 * at least 5 models
 * one-to-many and many-to-many relations
 * user authentication
+* application is deployed in heroku
 
 The topic of the application can be picked freely.
 
