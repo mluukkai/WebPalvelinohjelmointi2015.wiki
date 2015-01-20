@@ -1,6 +1,7 @@
 ## Ajankohtaista
 
-* [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) tehtävien deadline su 18.1. klo 23.59
+* [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) tehtävien deadline su 25.1. klo 23.59
+* [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md)
 * [tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
 * kurssin irc-kanava #wadror
 
