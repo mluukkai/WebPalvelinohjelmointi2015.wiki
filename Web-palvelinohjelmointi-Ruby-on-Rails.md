@@ -4,6 +4,7 @@
 * viikon 1 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko1)
 * [tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
 * kurssin irc-kanava #wadror
+* kurssikoe ti 3.3. klo 9.00 A111
 
 
 ## Yleistä
@@ -33,6 +34,8 @@ Yksi kurssin tärkeimmistä oppimistavoitteista on itsenäiseen tiedonhakuun kan
 ## Arvosteluperusteet
 
 Kurssin kokonaispistemäärä on 45 pistettä, laskuharjoitusten maksimi on 30 pistettä ja kokeen 15 pistettä. Kurssin läpäisy edellyttää vähintään 50% sekä kokonaispisteistä että koepisteistä. Laskuharjoitusten maksimipistemäärän saamiseen vaaditaan noin 90% tehtävien tekemistä. Puolet laskaripisteistä saa tekemällä noin 50% tehtävistä.
+
+Kurssikoe ti 3.3. klo 9.00 A111
 
 ## Opetus
 
