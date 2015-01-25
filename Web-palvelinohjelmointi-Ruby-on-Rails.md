@@ -1,5 +1,6 @@
 ## Ajankohtaista
 
+* [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) tehtävien deadline su 1.2. klo 23.59
 * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) tehtävien deadline su 25.1. klo 23.59
 * viikon 1 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko1)
 * [tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
