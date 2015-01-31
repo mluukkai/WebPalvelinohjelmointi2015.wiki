@@ -56,7 +56,7 @@ Viikolla 3 ohjausta on torstaina myös klo 15-16 välillä.
 * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) tehtävien deadline su 18.1. klo 23.59
 * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) tehtävien deadline su 25.1. klo 23.59
 * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) tehtävien deadline su 1.2. klo 23.59
-
+* [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko4.md) tehtävien deadline su 8.2. klo 23.59
 ## Linkkejä
 
 [Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/railsin-asennus)
