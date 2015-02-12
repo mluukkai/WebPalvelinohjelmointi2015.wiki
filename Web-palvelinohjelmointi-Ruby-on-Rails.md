@@ -52,8 +52,6 @@ Pajaohjaus pidetään luokassa B221
 * Keskiviikkoisin klo 13-15 (Kalle Ilves)
 * Torstaisin 13-15 (Leo Leppänen)
 
-Viikolla 3 ohjausta on torstaina myös klo 15-16 välillä.
-
 ## Materiaali ja laskarit
 
 * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) tehtävien deadline su 18.1. klo 23.59
