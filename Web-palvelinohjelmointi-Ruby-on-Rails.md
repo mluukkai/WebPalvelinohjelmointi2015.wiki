@@ -59,7 +59,7 @@ Pajaohjaus pidetään luokassa B221
 * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) tehtävien deadline su 1.2. klo 23.59
 * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko4.md) tehtävien deadline su 8.2. klo 23.59
 * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko5.md) tehtävien deadline su 15.2. klo 23.59
-* [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 12.2. klo 23.59
+* [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 22.2. klo 23.59
 ## Linkkejä
 
 [Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/railsin-asennus)
