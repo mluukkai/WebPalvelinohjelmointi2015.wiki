@@ -1,7 +1,7 @@
 ## Ajankohtaista
 
 * [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 25.2. klo 23.59
-* viikko 5 mallivastaus tulossa...
+* viikko 5 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko5)
 * viikko 4 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko4)
 * viikko 3 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko3)
 * viikon 2 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko2)
