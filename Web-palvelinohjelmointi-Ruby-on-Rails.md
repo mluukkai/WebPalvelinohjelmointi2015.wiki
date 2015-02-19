@@ -1,7 +1,7 @@
 ## Ajankohtaista
 
 * viikon 7 materiaali [valmiina](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko7.md) 
-* [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 25.2. klo 23.59
+* [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 22.2. klo 23.59
 * materiaali [1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) [3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) [4](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko4.md) [5](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko5.md) [6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) [7](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko7.md) 
 * viikko 5 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko5)
 * viikko 4 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko4)
