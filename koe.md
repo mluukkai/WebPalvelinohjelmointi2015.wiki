@@ -36,7 +36,7 @@ Kerro myös tarkasti mitä tapahtuu, jos maan luominen epäonnistuu, ja mikä vo
 
 **HUOM: Kaikki tehtävät liittyvät koepaperin lopusta löytyvään koodiin.**
 
-Kaikkien joukkueiden sivun _http://localhost:3000/countries_ näyttää seuraavalta:
+Kaikkien maiden sivun _http://localhost:3000/countries_ näyttää seuraavalta:
 
 ![kuva](https://github.com/mluukkai/WebPalvelinohjelmointi2015/raw/master/koe2.png)
 
