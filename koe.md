@@ -26,7 +26,7 @@ Kerro samalla mitä tarkoittaa _MVC-arkkitehtuuri_ ja miten se liittyy sovelluks
 
 Käyttäjä on navigoinut uuden maan luomissivulle:
 
-![kuva](https://github.com/mluukkai/wadror2014-stage/raw/master/koe1.png)
+![kuva](https://github.com/mluukkai/WebPalvelinohjelmointi2015/raw/master/koe1.png)
 
 Kerro mitä kaikkea sovelluksessa tapahtuu lomakkeen (views/countries/new.html.erb) lähettämisen seurauksena.
 
@@ -38,7 +38,7 @@ Kerro myös tarkasti mitä tapahtuu, jos maan luominen epäonnistuu, ja mikä vo
 
 Kaikkien joukkueiden sivun _http://localhost:3000/countries_ näyttää seuraavalta:
 
-![kuva](https://github.com/mluukkai/wadror2014-stage/raw/master/koe2.png)
+![kuva](https://github.com/mluukkai/WebPalvelinohjelmointi2015/raw/master/koe2.png)
 
 Sivun toteutus ei ole tällä hetkellä suorituskyvyltään erityisen hyvä. Jos maita olisi satoja ja kaupunkeja kymmeniä tuhansia, olisi sivu todennäköisesti erittäin hidas.
 
