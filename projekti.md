@@ -8,7 +8,7 @@ Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 Rekisteröi projektisi osoitteessa http://wadrorstats2015.herokuapp.com/projects/new
 
-Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-instanssiin (sekä Travisiin, CodeClimateenm etc... jos ne ovat käytössä) sekä dokumentaatioon (ks. ensimmäisen pallolistan alin bulletti)
+Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-instanssiin (sekä Travisiin, CodeClimateen etc... jos ne ovat käytössä) sekä dokumentaatioon (ks. ensimmäisen pallolistan alin bulletti)
 
 ### 1 op:n laajuisen suorituksen vaatimukset 
 
