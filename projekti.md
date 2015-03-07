@@ -22,7 +22,7 @@ Vapaavalintainen Rails-sovellus, joka oletusarvoisesti sisältää
 * deployattuna herokuun tai vastaavaan
 * sovelluksen käyttötarkoitus, lyhyt käyttöohje, datamalli (esim. [yuml.me](http://yuml.me):llä) sekä testausperiaate (mitä testattu rspecillä, mitä jätetty testauksen ulkopuolelle) kuvattuna githubin wikissä
 
-Projektin github-wikistä tulee löytyä myös päivittäisellä tasollä täytetty työaikakirjanpito
+**Projektin github-wikistä tulee löytyä myös päivittäisellä tasollä täytetty työaikakirjanpito**
 
 Edellisillä vaatimuksilla arvosana on "hyväksytty".
 
