@@ -72,22 +72,22 @@ Vastauksessa piti kuvata vähintään kahta optimointitekniikkaa. Useat tekniika
 
 ## tehtävä 4
 
-1. Modelin League luonti ja League-migraation kuvaus. (1p)
+1. Modelin Union luonti ja Union-migraation kuvaus. (1p)
 
 Jokin seuraavista:
-* rails generate scaffold League name:string year:integer
-* rails generate model League name:string year:integer
-* Mallin luonti käsin, perintä ActiveRecord::Base. Migraation luonti: rails generate migration CreateLeagues + kentät.
+* rails generate scaffold Union name:string year:integer
+* rails generate model Union name:string year:integer
+* Mallin luonti käsin, perintä ActiveRecord::Base. Migraation luonti: rails generate migration CreateUnions + kentät.
 
 Joko 2.1. tai 2.2.
 
 2.1. has_many, through:n käyttö.
 * Liitostaulumigraation luonti tai taulun kuvaus. (1p)
-* Modeleihin League ja Team has_many:t (ja has_many, through:t). Liitostaulumodeliin belongs_to:t. (1p)
+* Modeleihin Country ja Union has_many:t (ja has_many, through:t). Liitostaulumodeliin belongs_to:t. (2p)
 
 2.2. has_and_belongs_to_many:n käyttö.
 * Liitostaulumigraation luonti tai taulun kuvaus. (1p)
-* Modeleihin League ja Team has_and_belongs_to_many:t. (1p)
+* Modeleihin Country ja Union has_and_belongs_to_many:t. (2p)
 
 Migraatioiden suoritus tietokantaan.
 
@@ -96,10 +96,10 @@ Migraatioiden suoritus tietokantaan.
 	class CreateJoinTable < ActiveRecord::Migration
 	  def change
 	    # 2.1. x on esim. :memberships
-	    # 2.2. x on :leagues_teams
+	    # 2.2. x on :countries_unions
 	    create_table x do |t|
-	      t.integer :league_id
-	      t.integer :team_id
+	      t.integer :contry_id
+	      t.integer :union_id
 	    end
 	  end
 	end
