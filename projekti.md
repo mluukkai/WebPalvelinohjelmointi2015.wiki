@@ -12,7 +12,7 @@ Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-in
 
 ### 1 op:n laajuisen suorituksen vaatimukset 
 
-Vapaavalintainen Rails-sovellus joka oletusarvoisesti sisältää
+Vapaavalintainen Rails-sovellus, joka oletusarvoisesti sisältää
 
 * sisältää vähintään 4 tietokantataulua
 * mielellään sekä oneToMany- että manyToMany-yhteyksiä
@@ -21,6 +21,8 @@ Vapaavalintainen Rails-sovellus joka oletusarvoisesti sisältää
 * koodi githubissa
 * deployattuna herokuun tai vastaavaan
 * sovelluksen käyttötarkoitus, lyhyt käyttöohje, datamalli (esim. [yuml.me](http://yuml.me):llä) sekä testausperiaate (mitä testattu rspecillä, mitä jätetty testauksen ulkopuolelle) kuvattuna githubin wikissä
+
+Projektin github-wikistä tulee löytyä myös päivittäisellä tasollä täytetty työaikakirjanpito
 
 Edellisillä vaatimuksilla arvosana on "hyväksytty".
 
