@@ -59,23 +59,16 @@ pisteytys:
 
 **Kerro mitä ongelmia sivun toteutuksessa on suorituskyvyn kannalta? (1p)**
 
-1. Sivua varten haetaan ensiksi kaikki joukkueet omassa tietokantakyselyssä.
-2. Jokaisen joukkueen kohdalla lasketaan joukkueen maalit hakemalla kaikki joukkueen pelaajat erillisissä kyselyissä ja laskemalla näiden maalit yhteen.
+1. Sivua varten haetaan ensiksi kaikki maat omassa tietokantakyselyssä.
+2. Jokaisen maan kohdalla lasketaan maan väkiluku hakemalla kaikki maan kaupungit erillisissä kyselyissä ja laskemalla näiden väkiluvut yhteen.
 
 * Rails käyttää relaatioissa oletusarvoisesti lazy loading-menetelmää, jossa yhteydet selvitetään vasta niitä pyydettäessä.
-* Tehtävässä joukkueen pelaajat selvitettiin vasta kun näkymässä pyydettiin joukkueen maalitilastoa.
+* Tehtävässä maan kaupungit selvitettiin vasta kun näkymässä pyydettiin maan väkilukua.
 * Sivun luomiseen tehdään todella paljon tietokantapyyntöjä (N+1 ongelma), jonka takia sovelluksen suorituskyky on koetuksilla suurilla tietomäärillä.
 
 **Millä Railsin tarjoamilla tekniikoilla näitä voidaan optimoida? (1p) Mitkä ovat kunkin optimointitekniikan hyvät ja huonot puolet? (1p) Mitä muutoksia näiden käyttöönotto edellyttäisi koodin tasolla? (1p)**
 
 Vastauksessa piti kuvata vähintään kahta optimointitekniikkaa. Useat tekniikat ovat kompromisseja, joilla on sekä hyviä että huonoja puolia. Vastauksesta haluttiin myös konkreettinen kuvaus kunkin tekniikan käyttöönotosta.
-
-* Joukkuelista voidaan sivuttaa ja jokaisella sivulla näyttää vain N-joukkuetta (tai rajoittaa muuten). Yksittäisen sivun lataaminen nopeutuu, mutta optimointia voidaan silti parantaa. Esim. `Team.all.limit(10).offset(1)`. Sivutukseen löytyy myös valmiita gemejä (kts. https://github.com/mislav/will_paginate). Näkymään ja kontrolleriin pitää myös toteuttaa sivujen navigointi.
-* Tallennetaan tieto maaleista suoraan joukkueeseen luomalla tietokantaan esim. uusi `goals` sarake joukkueelle. Tällöin näkymän generointiin ei tarvita pelaajia, mutta toisaalta maaleja joutuu nyt hallitsemaan manuaalisesti.
-* Lasketaan maalit yhteen tietokantatasolla esim. ActiveRecordin tarjoamalla `sum`-metodilla. Suoraviivaista ja nopeuttaa laskentaa, mutta jättää silti optimoitavaa.
-* Käytetään eager loading-menetelmää joukkueiden lataamiseen. Tällöin joukkueiden pelaajat ladataan valmiiksi olioon, esim. `Team.includes(:players).all`. Kyselyiden määrä pienenee selvästi tässä tilanteessa, mutta eager-lataamista ei kuitenkaan kannata käyttää turhaan.
-* Tallennetaan joukkueet ja pelaajat välimuistiin manuaalisesti, esim. `Rails.cache…`. Tällöin tallennuksen logiikka tulee toteuttaa itse. Vielä parempi ratkaisu on tallentaa näkymän listaus Railsin fragmenttivälimuistiin suoraan näkymästä, esim. `<% cache 'teams_list', skip_digest: true do %> … <% end %>`. Jatkossa sivu ladataan välimuistista ja tietokantakyselyitä ei tarvita. Ongelmana on pitää tieto ajantasaisena. Välimuisti voidaan päivittää manuaalisesti, aikasidonnaisesti (kts. "eventual consistency") tai automaattisesti kun joukkueisiin tai niiden pelaajiin tulee muutoksia. Välimuisti toki käyttää talletus- tai muistiresursseja riippuen asetuksista. Välimuistin käyttäminen saattaa myös tehdä testaamisesta hieman haastavampaa.
-* Muita mahdollisia optimointikeinoja: HTTP ETag, laskennan siirtäminen selainpuolelle (toisaalta tällöinkin relaatiot pitää ratkoa ensin palvelimella) tai jokin muu järkevästi perusteltu optimointikeino.
 
 ## tehtävä 4
 
