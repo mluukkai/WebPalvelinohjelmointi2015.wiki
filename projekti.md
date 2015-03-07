@@ -6,7 +6,7 @@ Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 ### ilmoittautuminen
 
-Rekisteröi projektisi osoitteessa http://wadrorstats2015.herokuapp.com/projects/new
+Rekisteröi projektisi osoitteeseen http://wadrorstats2015.herokuapp.com/projects/new viimeistään su 15.3.
 
 Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-instanssiin (sekä Travisiin, CodeClimateen etc... jos ne ovat käytössä) sekä dokumentaatioon (ks. ensimmäisen pallolistan alin bulletti)
 
