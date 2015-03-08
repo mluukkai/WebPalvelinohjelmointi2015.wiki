@@ -26,8 +26,8 @@ Täydet pisteet jos suunilleen jokainen vaihe oli mainittu tai kävi vastauksest
 
 ## tehtävä 2
 
-1. selain tekee HTTP POST -pyynnön osoitteeseen _/countries_. Pyynnön mukana välittyy tieto luodun maan nimestä
-2. routes.rb:n määrittelyn <code>post '/countries_', to:'countries_#create'</code> perusteella kutsutaan <code>CountriesController</code>:in metodia <code>create</code>
+1. selain tekee HTTP POST -pyynnön osoitteeseen /countries. Pyynnön mukana välittyy tieto luodun maan nimestä
+2. routes.rb:n määrittelyn <code>post '/countries', to:'countries#create'</code> perusteella kutsutaan <code>CountriesController</code>:in metodia <code>create</code>
 3. kontrolleri pääsee käsiksi lomakkeen lähettämiin tietoihin <code>params</code>-muuttujan avulla, käyttäen require- ja permit-metodeja, käytännössä tieto on hash muotoa <code>{ :name => "Finland" }</code>
 4. kontrolleri luo uuden Country-olion lomakkeen tiedoilla ja tallettaa sen muuttujaan @country
 5. kontrolleri pyytää olioa tallentumaan kutsumalla sen metodia save
