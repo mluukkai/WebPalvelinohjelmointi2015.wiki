@@ -98,7 +98,7 @@ Migraatioiden suoritus tietokantaan.
 	    # 2.1. x on esim. :memberships
 	    # 2.2. x on :countries_unions
 	    create_table x do |t|
-	      t.integer :contry_id
+	      t.integer :country_id
 	      t.integer :union_id
 	    end
 	  end
