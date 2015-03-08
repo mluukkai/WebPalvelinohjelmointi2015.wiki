@@ -17,16 +17,16 @@ Sovelluksen toiminta osoitteeseen http://localhost:3000/countries/1 HTTP GET -py
 5. haettua resurssia käsitellään <code>Country</code>-luokan instanssina
 6. kontrolleri asettaa haetun resurssin instanssimuuttujaan <code>@country</code>
 7. kontrollerin lopussa suoritetaan oletusarvoisen näkymätemplaten <code>views/countries/show.html.erb</code> renderöinti
-8. template 'näkee' kontrollerin asettaman instanssimuuttujan <code>@country</code> kautta sivua vastaavan joukkueen
-9. joukkuetta vastaava model-luokka on määritelty sisältämään joukon <code>City</code>-luokan olioita (has many...), joihin joukkue pääsee käsiksi metodin <code>cities</code> avulla
-10. näkymätemplate renderöi joukkueen sivulle (maan nimen lisäksi) each-iteraattorin avulla läpikäydenmaahan liittyvät kaupungit
+8. template 'näkee' kontrollerin asettaman instanssimuuttujan <code>@country</code> kautta sivua vastaavan maan
+9. maata vastaava model-luokka on määritelty sisältämään joukon <code>City</code>-luokan olioita (has many...), joihin maa pääsee käsiksi metodin <code>cities</code> avulla
+10. näkymätemplate renderöi maan sivulle (maan nimen lisäksi) each-iteraattorin avulla läpikäydenmaahan liittyvät kaupungit
 11. näkymätemplaten renderöinnin seurauksena syntyy HTML-sivu, joka palautetaan selaimelle yhdessä HTTP-statuskoodin (200) kanssa
 
 Täydet pisteet jos suunilleen jokainen vaihe oli mainittu tai kävi vastauksesta ilmi. Noin -0.5p jokaisen oleellisen vaiheen maininnan puutteesta.
 
 ## tehtävä 2
 
-1. selain tekee HTTP POST -pyynnön osoitteeseen _/countries_. Pyynnön mukana välittyy tieto luodun joukkueen nimestä
+1. selain tekee HTTP POST -pyynnön osoitteeseen _/countries_. Pyynnön mukana välittyy tieto luodun maan nimestä
 2. routes.rb:n määrittelyn <code>post '/countries_', to:'countries_#create'</code> perusteella kutsutaan <code>CountriesController</code>:in metodia <code>create</code>
 3. kontrolleri pääsee käsiksi lomakkeen lähettämiin tietoihin <code>params</code>-muuttujan avulla, käyttäen require- ja permit-metodeja, käytännössä tieto on hash muotoa <code>{ :name => "Finland" }</code>
 4. kontrolleri luo uuden Team-olion lomakkeen tiedoilla ja tallettaa sen muuttujaan @country
