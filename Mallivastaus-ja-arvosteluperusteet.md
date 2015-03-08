@@ -48,8 +48,8 @@ jos talletus ei onnistu eli olio on epävalidi:
 
 pisteytys:
 
-* POST ja reititys oikealle metodille 1p
-* formin tietojen aksessointi ja olion luominen 1p
+* POST ja reititys oikealle metodille 0.5p
+* formin tietojen aksessointi ja olion luominen 0.5p
 * validointi (millä perusteella ja milloin) 1p
 * redirect jos validi 1p 
 * renderöinti virheilmoituksilla 1p
