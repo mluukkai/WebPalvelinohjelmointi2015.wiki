@@ -1,4 +1,4 @@
-Kurssiin liittyy 1-2 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline su 3.5. klo 23.59).
+Kurssiin liittyy 1-2 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline su 10.5. klo 23.59).
 
 Harjoitustyöhön ei sisälly ollenkaan kontaktiopetusta. Periodin lopussa järjestetään demotilaisuus, jossa osallistujat esittelevät tuotoksiaan.
 
