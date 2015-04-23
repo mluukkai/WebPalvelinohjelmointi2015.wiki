@@ -4,6 +4,10 @@ Harjoitustyöhön ei sisälly ollenkaan kontaktiopetusta. Periodin lopussa järj
 
 Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
+### demot
+
+Demot pidetään tiistaina 28.4. 10-12 tilassa BK107.
+
 ### ilmoittautuminen
 
 Rekisteröi projektisi osoitteeseen http://wadrorstats2015.herokuapp.com/projects/new viimeistään su 15.3.
