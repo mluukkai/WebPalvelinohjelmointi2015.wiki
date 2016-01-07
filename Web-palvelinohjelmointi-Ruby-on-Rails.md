@@ -6,12 +6,6 @@
   * kurssin [tulokset](https://github.com/mluukkai/WebPalvelinohjelmointi2015/raw/master/wadror-2015-tulokset.pdf)
   * erillistä palautustilaisuutta ei järjestetä, jos olet kiinnostunut tehtäviesi arvostelusta, ota yhteyttä suoraan kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
 * materiaali [1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) [3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) [4](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko4.md) [5](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko5.md) [6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) [7](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko7.md) 
-* viikko 6 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko6)
-* viikko 5 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko5)
-* viikko 4 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko4)
-* viikko 3 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko3)
-* viikon 2 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko2)
-* viikon 1 [mallivastaus](https://github.com/mluukkai/WebPalvelinohjelmointi2015/tree/master/mallivastaukset/viikko1)
 * [tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
 * kurssin irc-kanava #wadror
 
