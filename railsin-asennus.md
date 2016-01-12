@@ -36,7 +36,7 @@ Seuraa sivun https://github.com/sstephenson/rbenv#installation kohtaa Installati
 * HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
 * HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/sstephenson/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
 
-Voit myös haluessasi suorittaa rbenvin, ruby 2.2.0 ja railsin asennuksen copy-pasteamalla allaolevan koodin terminaaliin:
+Voit myös haluessasi suorittaa rbenvin, ruby 2.3.0 ja railsin asennuksen copy-pasteamalla allaolevan koodin terminaaliin:
 ```shell
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$HOME/.rbenv/shims:$PATH"' >> ~/.bash_profile
@@ -45,8 +45,8 @@ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 source ~/.bashrc
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-rbenv install 2.2.0
-rbenv global 2.2.0
+rbenv install 2.3.0
+rbenv global 2.3.0
  
 echo 'gem: --no-ri --no-rdoc' >> ~/.gemrc
 gem install rdoc
