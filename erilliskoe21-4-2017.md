@@ -69,7 +69,7 @@ ja lisätään tiedostoon _view/layouts/application.erb.html_ seuraava
  <%= session[:cnt] %>
 ```
 
-Kerro tarkasti miten lisäykset muuttavat ohjelman toimintaa.
+Kerro tarkasti miten lisäykset vaikuttavat ohjelman toimintaan.
 
 ##  Kaikkin kokeen tehtäviin liittyvä ohjelmakoodi
 
